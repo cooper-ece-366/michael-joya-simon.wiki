@@ -20,7 +20,7 @@ User has the ability to ...
 # Functional Requirements
 * (FR-0) Requirement: access the LAVA app on domain name (*not known yet*) on the web <br>
 * (FR-1) Requirement: From UR-1, utilize the Google sign-in API <br> 
-**(FR-1-A) Assumption(s): The user has a Google account <br> 
+** (FR-1-A) Assumption(s): The user has a Google account <br> 
 * (FR-2) Requirement: From UR-2, the profile will display an avatar, a bio, and relevant tags/data <br> 
 * (FR-3) Requirement: From UR-3, search filters include location, tags, age, gender, etc. <br> 
 * (FR-4) Requirement: From UR-3, filtered results are sorted by priority <br> 
@@ -35,7 +35,10 @@ User has the ability to ...
 # User Stories
 * (US-1): From FR-0, purchase the domain name <br> 
 * (US-2): From FR-0, configure domain name into the cloud provider of choice <br>
-* (US-3): From FR-1, 
+* (US-3): From FR-1, use the Google Sign-in API and set up front end routing capabilities for the login process <br>
+* (US-4): From FR-2, create profile component to route on the webpage that can handle images and text-input <br>
+* (US-5): From FR-3, implement search GUI and filter listing parameters in sidebar/search component <br> 
+* (US-6): From FR-3, 
 
 A LAVA user would start by creating their own account. This account would include information such as name, age, a brief summary about themselves, skills they are comfortable with, and skills they would love to learn (potential more data points as well but these are the major ones). Once the account is made and customized for the individual, they can find people with similar interests using the search feature, which is able to be filtered by skill, location, mutual friends, etc. If they find someone they would like to learn with, they can send a meetup request with a short description of what they intend to do with the interaction. The other user then has the option to either accept or deny this request. If accepted the two users share their contact information and can schedule a time to meetup.  
 
