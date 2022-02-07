@@ -20,7 +20,7 @@ User has the ability to ...
 # Functional Requirements
 * (FR-0) Requirement: access the LAVA app on domain name (*not known yet*) on the web <br>
 * (FR-1) Requirement: From UR-1, utilize the Google sign-in API <br> 
-* * (FR-1-A) Assumption(s): The user has a Google account <br> 
+   * (FR-1-A) Assumption(s): The user has a Google account <br> 
 * (FR-2) Requirement: From UR-2, the profile will display an avatar, a bio, and relevant tags/data <br> 
 * (FR-3) Requirement: From UR-3, search filters include location, tags, age, gender, etc. <br> 
 * (FR-4) Requirement: From UR-3, filtered results are sorted by priority <br> 
