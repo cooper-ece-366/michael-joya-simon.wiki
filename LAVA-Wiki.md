@@ -14,10 +14,10 @@ User has the ability to ...
 * (UR-7) post pictures and updates to their profile
 
 ## System Requirements
-*(SR-1) App will be used in mobile or web browser
-*(SR-2) Database stores user information
+* (SR-1) App will be used in mobile or web browser
+* (SR-2) Database stores user information
 
-#Functional Requirements
+# Functional Requirements
 
 
 
