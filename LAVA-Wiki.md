@@ -30,7 +30,7 @@ User has the ability to ...
 * (FR-8) Requirement: From UR-6, system queues events in scheduler <br> 
 * (FR-9) Requirement: From UR-7, view feed of relevant profiles <br> 
 
-# Non-Function Requirements 
+# Non-Functional Requirements 
 
 # User Stories
 * (US-1): From FR-0, purchase the domain name <br> 
