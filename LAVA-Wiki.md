@@ -10,7 +10,7 @@ User has the ability to ...
 * (UR-3) search for study-buddies based on interests, skills, other demographics
 * (UR-4) view and send message/study-buddy requests
 * (UR-5) engage in chatrooms
-* (UR-6) schedule events in calendar
+* (UR-6) schedule events 
 * (UR-7) post pictures and updates to their profile
 
 ## System Requirements
@@ -18,10 +18,24 @@ User has the ability to ...
 * (SR-2) Database stores user information
 
 # Functional Requirements
+* (FR-0) Requirement: access the LAVA app on domain name (*not known yet*) on the web <br>
+* (FR-1) Requirement: From UR-1, utilize the Google sign-in API <br> 
+**(FR-1-A) Assumption(s): The user has a Google account <br> 
+* (FR-2) Requirement: From UR-2, the profile will display an avatar, a bio, and relevant tags/data <br> 
+* (FR-3) Requirement: From UR-3, search filters include location, tags, age, gender, etc. <br> 
+* (FR-4) Requirement: From UR-3, filtered results are sorted by priority <br> 
+* (FR-5) Requirement: From UR-3/4, ways to proceed from search results (e.g view profile, add friend, send message) <br> 
+* (FR-6) Requirement: From UR-4/5, have a messageboard, a chatroom, and pending requests <br>
+* (FR-7) Requirement: From UR-5, the chatroom is live and secure <br> 
+* (FR-8) Requirement: From UR-6, system queues events in scheduler <br> 
+* (FR-9) Requirement: From UR-7, view feed of relevant profiles <br> 
 
+# Non-Function Requirements 
 
-
-
+# User Stories
+* (US-1): From FR-0, purchase the domain name <br> 
+* (US-2): From FR-0, configure domain name into the cloud provider of choice <br>
+* (US-3): From FR-1, 
 
 A LAVA user would start by creating their own account. This account would include information such as name, age, a brief summary about themselves, skills they are comfortable with, and skills they would love to learn (potential more data points as well but these are the major ones). Once the account is made and customized for the individual, they can find people with similar interests using the search feature, which is able to be filtered by skill, location, mutual friends, etc. If they find someone they would like to learn with, they can send a meetup request with a short description of what they intend to do with the interaction. The other user then has the option to either accept or deny this request. If accepted the two users share their contact information and can schedule a time to meetup.  
 
