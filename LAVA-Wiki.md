@@ -1,19 +1,19 @@
 Welcome to the michael-joya-simon wiki!
-#Business Outcomes
+# Business Outcomes
 LAVA strives to assist people in finding their perfect learning community. Users are encouraged to find their “study-buddy” through LAVA to pick up a new skill, refine an existing one, and most importantly, help others learn as well.
 
 
-##User Requirements
+## User Requirements
 User has the ability to ...
-*(UR-1) sign up/sign in to LAVA account
-*(UR-2) create and edit profile
-*(UR-3) search for study-buddies based on interests, skills, other demographics
-*(UR-4) view and send message/study-buddy requests
-*(UR-5) engage in chatrooms
-*(UR-6) schedule events in calendar
-*(UR-7) post pictures and updates to their profile
+* (UR-1) sign up/sign in to LAVA account
+* (UR-2) create and edit profile
+* (UR-3) search for study-buddies based on interests, skills, other demographics
+* (UR-4) view and send message/study-buddy requests
+* (UR-5) engage in chatrooms
+* (UR-6) schedule events in calendar
+* (UR-7) post pictures and updates to their profile
 
-##System Requirements
+## System Requirements
 *(SR-1) App will be used in mobile or web browser
 *(SR-2) Database stores user information
 
