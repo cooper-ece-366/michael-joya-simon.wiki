@@ -1,6 +1,7 @@
 Welcome to the michael-joya-simon wiki!
-![lavawiki1](https://user-images.githubusercontent.com/95701797/155925116-e16707fa-c550-4ab1-90e7-7088f5f2591c.png)
-![lavawiki2](https://user-images.githubusercontent.com/95701797/155925138-458a519a-7f13-4de5-9fdb-5f350eb2bb37.png)
+
+![lavawiki1](https://user-images.githubusercontent.com/95701797/155925350-78d1c35f-0f50-45b0-ad61-c0357a842bdb.png)
+![lavawiki3](https://user-images.githubusercontent.com/95701797/155925764-a82437ea-1797-4850-9c8e-6edad20c0ab3.png)
 
 
 # Business Outcomes
