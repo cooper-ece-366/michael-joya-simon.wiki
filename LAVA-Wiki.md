@@ -1,6 +1,6 @@
 Welcome to the michael-joya-simon wiki!
+![lavawiki1](https://user-images.githubusercontent.com/95701797/155925856-36309f9c-fd3c-4b83-b6da-cd65606a7d3d.png)
 
-![lavawiki1](https://user-images.githubusercontent.com/95701797/155925350-78d1c35f-0f50-45b0-ad61-c0357a842bdb.png)
 ![lavawiki3](https://user-images.githubusercontent.com/95701797/155925764-a82437ea-1797-4850-9c8e-6edad20c0ab3.png)
 
 
