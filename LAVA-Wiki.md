@@ -38,7 +38,7 @@ User has the ability to ...
 * (US-3): From FR-1, use the Google Sign-in API and set up front end routing capabilities for the login process <br>
 * (US-4): From FR-2, create profile component to route on the webpage that can handle images and text-input <br>
 * (US-5): From FR-3, implement search GUI and filter listing parameters in sidebar/search component <br> 
-* (US-6): From FR-3, 
+* (US-6): From FR-3, create react app and set up initial routing
 
 Potential SW Implementation: 
 
