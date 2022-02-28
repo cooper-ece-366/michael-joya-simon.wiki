@@ -1,4 +1,8 @@
 Welcome to the michael-joya-simon wiki!
+![lavawiki1](https://user-images.githubusercontent.com/95701797/155925116-e16707fa-c550-4ab1-90e7-7088f5f2591c.png)
+![lavawiki2](https://user-images.githubusercontent.com/95701797/155925138-458a519a-7f13-4de5-9fdb-5f350eb2bb37.png)
+
+
 # Business Outcomes
 LAVA strives to assist people in finding their perfect learning community. Users are encouraged to find their “study-buddy” through LAVA to pick up a new skill, refine an existing one, and most importantly, help others learn as well.
 
