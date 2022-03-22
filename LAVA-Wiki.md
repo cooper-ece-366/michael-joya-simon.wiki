@@ -34,6 +34,7 @@ User has the ability to ...
 * (FR-7) Requirement: From UR-5, the chatroom is live and secure <br> 
 * (FR-8) Requirement: From UR-6, system queues events in scheduler <br> 
 * (FR-9) Requirement: From UR-7, view feed of relevant profiles <br> 
+* (FR-10) Requirement: easily navigate home page, with profile, feed, friends, search bar <br>
 
 # Non-Functional Requirements 
 
@@ -44,6 +45,8 @@ User has the ability to ...
 * (US-4): From FR-2, create profile component to route on the webpage that can handle images and text-input <br>
 * (US-5): From FR-3, implement search GUI and filter listing parameters in sidebar/search component <br> 
 * (US-6): From FR-3, create react app and set up initial routing
+* (US-7): From FR-10, wireframe homepage
+* (US-8): From FR-10, create Friendpage that shows list of friends and friend requests
 
 Potential SW Implementation: 
 
