@@ -44,9 +44,11 @@ User has the ability to ...
 * (US-3): From FR-1, use the Google/Facebook/Github Authenticator API and set up front end routing capabilities for the login process <br>
 * (US-4): From FR-2, create profile component to route on the webpage that can handle images and text-input <br>
 * (US-5): From FR-3, implement search GUI and filter listing parameters in sidebar/search component <br> 
-* (US-6): From FR-3, create react app and set up initial routing
-* (US-7): From FR-10, wireframe lava application
-* (US-8): From FR-10, create Friendpage that shows list of friends and friend requests
+* (US-6): From FR-3, create react app and set up initial routing <br> 
+* (US-7): From FR-10, wireframe lava application <br> 
+* (US-8): From FR-10, create Study Buddy page that shows list of friends and friend requests <br> 
+* (US-9): From FR-5, view user when clicked on in the filtering component displaying all relevant information <br> 
+* (US-10): From FR-8, make calendar component that showcases all new events and plans that have been created <br>
 
 Potential SW Implementation: 
 
