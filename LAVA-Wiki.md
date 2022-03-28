@@ -34,18 +34,18 @@ User has the ability to ...
 * (FR-7) Requirement: From UR-5, the chatroom is live and secure <br> 
 * (FR-8) Requirement: From UR-6, system queues events in scheduler <br> 
 * (FR-9) Requirement: From UR-7, view feed of relevant profiles <br> 
-* (FR-10) Requirement: easily navigate home page, with profile, feed, friends, search bar <br>
+* (FR-10) Requirement: FROM UR-3/4, easily navigate home page, with profile, feed, friends <br>
 
 # Non-Functional Requirements 
 
 # User Stories
 * (US-1): From FR-0, purchase the domain name <br> 
 * (US-2): From FR-0, configure domain name into the cloud provider of choice <br>
-* (US-3): From FR-1, use the Google Sign-in API and set up front end routing capabilities for the login process <br>
+* (US-3): From FR-1, use the Google/Facebook/Github Authenticator API and set up front end routing capabilities for the login process <br>
 * (US-4): From FR-2, create profile component to route on the webpage that can handle images and text-input <br>
 * (US-5): From FR-3, implement search GUI and filter listing parameters in sidebar/search component <br> 
 * (US-6): From FR-3, create react app and set up initial routing
-* (US-7): From FR-10, wireframe homepage
+* (US-7): From FR-10, wireframe lava application
 * (US-8): From FR-10, create Friendpage that shows list of friends and friend requests
 
 Potential SW Implementation: 
