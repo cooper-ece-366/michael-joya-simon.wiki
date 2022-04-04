@@ -49,6 +49,9 @@ User has the ability to ...
 * (US-8): From FR-10, create Study Buddy page that shows list of friends and friend requests <br> 
 * (US-9): From FR-5, view user when clicked on in the filtering component displaying all relevant information <br> 
 * (US-10): From FR-8, make calendar component that showcases all new events and plans that have been created <br>
+* (US-11): From FR-5, make frontend "Edit Profile" tab properly save data and connect to backend with API get/post requests <br>
+* (US-12): From FR-5, create table in MySQL database for friends and incoming/outgoing requests and connect to "Study Buddies" page on the frontend <br>
+* (US-13): From FR-5, make filtering tool connect to backend users table and properly query using parameters in filter <br>
 
 Potential SW Implementation: 
 
