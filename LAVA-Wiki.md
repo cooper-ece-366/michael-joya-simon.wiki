@@ -52,6 +52,7 @@ User has the ability to ...
 * (US-11): From FR-5, make frontend "Edit Profile" tab properly save data and connect to backend with API get/post requests <br>
 * (US-12): From FR-5, create table in MySQL database for friends and incoming/outgoing requests and connect to "Study Buddies" page on the frontend <br>
 * (US-13): From FR-5, make filtering tool connect to backend users table and properly query using parameters in filter <br>
+* (US-14): From FR-10, make profile/bio component visible on homepage and friends page with routing to profile and edit feature.
 
 Potential SW Implementation: 
 
