@@ -65,3 +65,5 @@ Implementing tags and tag trees for data points - skills, interests, etc. for im
 Database for users and login information, with their friends list, skills, and all other data points pertaining to them. Scale as the number of users increases.
 
 Nearby public workspace suggestion. Google Maps API - nearest wework, library, cafe, studio - depending on skill in question. Calculating the best place to meet for two people. Travel time and mode sensitive (potentially).
+
+https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-11):-Connect-Edit-Profile-to-Database
