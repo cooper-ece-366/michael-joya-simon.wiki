@@ -1,0 +1,4 @@
+### Engineer: Michael Bentivegna
+### Points: 5
+
+The filtering tool is currently not set up to properly query users from the backend; thus far it only displays test data and logs any input parameters from the filter into the console.  The goal is to have the filter tool fully operational with the backend users database.  Make an POST request API endpoint that accepts filtering parameters and returns the list of users that satisfy each of those parameters.  Then on the frontend properly update the logic to make the POST request and retrieve the data when the filtering button is clicked.  The data should be displayed on the frontend using map() to display each user in their own card.  The formatting of these cards does not need to be optimized yet and the "Request Study Buddy" button will not be operational until the friends database user story is completed.
