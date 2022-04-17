@@ -66,5 +66,5 @@ Database for users and login information, with their friends list, skills, and a
 
 Nearby public workspace suggestion. Google Maps API - nearest wework, library, cafe, studio - depending on skill in question. Calculating the best place to meet for two people. Travel time and mode sensitive (potentially).
 
-[US-11](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-11):-Connect-Edit-Profile-to-Database)
+[US-11](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-11):-Connect-Edit-Profile-to-Database) <br>
 [US-13](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-13):-Get-Filter-Tool-to-Properly-Query-Other-Lava-Users)
