@@ -70,6 +70,10 @@ User has the ability to ...
 [US-12](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-12):-Study-Buddies-Connection) <br>
 [US-13](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-13):-Get-Filter-Tool-to-Properly-Query-Other-Lava-Users) <br>
 
+[US-14](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-14):-Make-Snap-Profile-Component) <br>
+[US-15](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-15):-Unit-Testing) <br>
+[US-16](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-16):-Overall-Website-CSS) <br>
+
 
 ### Sprint Planning
 
