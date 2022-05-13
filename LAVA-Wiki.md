@@ -17,7 +17,7 @@ User has the ability to ...
 * (UR-5) engage in chatrooms
 * (UR-6) schedule events 
 * (UR-7) post pictures and updates to their profile
-* (UR-8) make the app look like a professional social media app
+* (UR-8) look professional
 
 ## System Requirements
 * (SR-1) App will be used in mobile or web browser
@@ -32,11 +32,11 @@ User has the ability to ...
 * (FR-4) Requirement: From UR-3, filtered results are sorted by priority <br> 
 * (FR-5) Requirement: From UR-3/4, ways to proceed from search results (e.g view profile, add friend, send message) <br> 
 * (FR-6) Requirement: From UR-4/5, have a messageboard, a chatroom, and pending requests <br>
-* (FR-7) Requirement: From UR-5, the chatroom is live and secure <br> 
+* (FR-7) Requirement: From UR-5, the data is live and secure <br> 
 * (FR-8) Requirement: From UR-6, system queues events in scheduler <br> 
 * (FR-9) Requirement: From UR-7, view feed of relevant profiles <br> 
-* (FR-10) Requirement: FROM UR-3/4, easily navigate home page, with profile, feed, friends <br>
-* (FR-11) Requirement: FROM UR-8, pages and the transitions between them should look professional <br>
+* (FR-10) Requirement: From UR-3/4, easily navigate home page, with profile, feed, friends <br>
+* (FR-11) Requirement: From UR-8, pages and the transitions between them should look professional <br>
 
 # Non-Functional Requirements 
 
@@ -55,8 +55,8 @@ User has the ability to ...
 * (US-12): From FR-5, create table in MySQL database for friends and incoming/outgoing requests and connect to "Study Buddies" page on the frontend <br>
 * (US-13): From FR-5, make filtering tool connect to backend users table and properly query using parameters in filter <br>
 * (US-14): From FR-10, make profile/bio component visible on homepage and friends page with routing to profile and edit feature. <br>
-* (US-15): From FR-10, complete unit testing for backend java functions <br>
-* (US-16): From FR-10, finalize website css and formatting for final presentation and demo <br>
+* (US-15): From FR-3/4, complete unit testing for backend java functions <br>
+* (US-16): From FR-11, finalize website css and formatting for final presentation and demo <br>
 
 
 [US-11](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-11):-Connect-Edit-Profile-to-Database) <br>
