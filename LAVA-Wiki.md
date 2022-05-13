@@ -57,7 +57,7 @@ User has the ability to ...
 * (US-16): From FR-11, finalize website css and formatting for final presentation and demo <br>
 
 
-### Specifics for each User Story
+### User Story Specifics
 [US-11](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-11):-Connect-Edit-Profile-to-Database) <br>
 [US-12](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-12):-Study-Buddies-Connection) <br>
 [US-13](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-13):-Get-Filter-Tool-to-Properly-Query-Other-Lava-Users) <br>
