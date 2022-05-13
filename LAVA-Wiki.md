@@ -65,7 +65,7 @@ User has the ability to ...
 [US-7](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-7):-Wireframe-Frontend) <br>
 [US-8](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-8):-See-Study-Buddies) <br>
 [US-9](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-9):-View-User-From-Filter) <br>
-[US-10](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-10):-Calendar-Scheduler) <br>
+[US-10](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-10):-Calendar---Scheduler) <br>
 [US-11](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-11):-Connect-Edit-Profile-to-Database) <br>
 [US-12](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-12):-Study-Buddies-Connection) <br>
 [US-13](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-13):-Get-Filter-Tool-to-Properly-Query-Other-Lava-Users) <br>
