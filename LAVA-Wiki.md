@@ -1,7 +1,7 @@
 # Welcome to the Lava Wiki!
 
 ## UML Diagram
-(https://ibb.co/r7HtLXG)
+!(https://ibb.co/r7HtLXG)
 
 ## Business Outcomes
 LAVA strives to assist people in finding their perfect learning community. Users are encouraged to find their “study-buddy” through LAVA to pick up a new skill, refine an existing one, and most importantly, help others learn as well.
