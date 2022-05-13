@@ -2,6 +2,8 @@
 
 ## UML Diagram
 
+![UML Diagram](https://user-images.githubusercontent.com/66694978/168400210-26f92091-3514-48db-a8ef-955655bd1730.PNG)
+
 ## Business Outcomes
 LAVA strives to assist people in finding their perfect learning community. Users are encouraged to find their “study-buddy” through LAVA to pick up a new skill, refine an existing one, and most importantly, help others learn as well.
 
