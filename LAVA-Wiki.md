@@ -17,6 +17,7 @@ User has the ability to ...
 * (UR-5) engage in chatrooms
 * (UR-6) schedule events 
 * (UR-7) post pictures and updates to their profile
+* (UR-8) make the app look like a professional social media app
 
 ## System Requirements
 * (SR-1) App will be used in mobile or web browser
@@ -35,6 +36,7 @@ User has the ability to ...
 * (FR-8) Requirement: From UR-6, system queues events in scheduler <br> 
 * (FR-9) Requirement: From UR-7, view feed of relevant profiles <br> 
 * (FR-10) Requirement: FROM UR-3/4, easily navigate home page, with profile, feed, friends <br>
+* (FR-11) Requirement: FROM UR-8, pages and the transitions between them should look professional <br>
 
 # Non-Functional Requirements 
 
@@ -52,22 +54,13 @@ User has the ability to ...
 * (US-11): From FR-5, make frontend "Edit Profile" tab properly save data and connect to backend with API get/post requests <br>
 * (US-12): From FR-5, create table in MySQL database for friends and incoming/outgoing requests and connect to "Study Buddies" page on the frontend <br>
 * (US-13): From FR-5, make filtering tool connect to backend users table and properly query using parameters in filter <br>
-* (US-14): From FR-10, make profile/bio component visible on homepage and friends page with routing to profile and edit feature.
+* (US-14): From FR-10, make profile/bio component visible on homepage and friends page with routing to profile and edit feature. <br>
+* (US-15): From FR-10, complete unit testing for backend java functions <br>
+* (US-16): From FR-10, finalize website css and formatting for final presentation and demo <br>
 
-Potential SW Implementation: 
-
-Account, encrypt password, two-factor/log-in via other platforms i.e Facebook, LinkedIn, Google for verification. Protect basic information (registration email, IPs in chat rooms).
-
-Location services and protecting location information where relevant. Google Maps API for closest relevant people in search. 
-
-Implementing tags and tag trees for data points - skills, interests, etc. for improved sorting. Potentially automate to local or if you are moving somewhere new, you can search for results in any area. 
-
-Database for users and login information, with their friends list, skills, and all other data points pertaining to them. Scale as the number of users increases.
-
-Nearby public workspace suggestion. Google Maps API - nearest wework, library, cafe, studio - depending on skill in question. Calculating the best place to meet for two people. Travel time and mode sensitive (potentially).
 
 [US-11](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-11):-Connect-Edit-Profile-to-Database) <br>
-[US-12](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-12):-Study-Buddies-Connection)<br>
+[US-12](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-12):-Study-Buddies-Connection) <br>
 [US-13](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-13):-Get-Filter-Tool-to-Properly-Query-Other-Lava-Users) <br>
 
 
