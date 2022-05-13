@@ -4,6 +4,10 @@
 
 ![UML Diagram](https://user-images.githubusercontent.com/66694978/168400210-26f92091-3514-48db-a8ef-955655bd1730.PNG)
 
+## Sequence Diagram
+
+![Sequence Diagram](https://user-images.githubusercontent.com/66694978/168402167-fd74b90b-88e2-4dcb-acf8-a2084de06350.PNG)
+
 ## Business Outcomes
 LAVA strives to assist people in finding their perfect learning community. Users are encouraged to find their “study-buddy” through LAVA to pick up a new skill, refine an existing one, and most importantly, help others learn as well.
 
