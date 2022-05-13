@@ -8,8 +8,11 @@ Welcome to the Lava Wiki!
 LAVA strives to assist people in finding their perfect learning community. Users are encouraged to find their “study-buddy” through LAVA to pick up a new skill, refine an existing one, and most importantly, help others learn as well.
 
 
+### Sprint Planning
+LINKKKKK
+
 ### User Requirements
-User has the ability to ...
+User has the ability to...
 * (UR-1) sign up/sign in to LAVA account
 * (UR-2) create and edit profile
 * (UR-3) search for study-buddies based on interests, skills, other demographics
@@ -72,8 +75,4 @@ User has the ability to ...
 [US-14: Make Snap Profile Component](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-14):-Make-Snap-Profile-Component) <br>
 [US-15: Unit Testing](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-15):-Unit-Testing) <br>
 [US-16: Overall Website CSS](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-16):-Overall-Website-CSS) <br>
-
-
-### Sprint Planning
-
 
