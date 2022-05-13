@@ -1,10 +1,15 @@
 # Welcome to the Lava Wiki!
 
+## UML Diagram
+
+
 ## Business Outcomes
 LAVA strives to assist people in finding their perfect learning community. Users are encouraged to find their “study-buddy” through LAVA to pick up a new skill, refine an existing one, and most importantly, help others learn as well.
 
 ## Sprint Planning
 LINKKKKK
+
+## Requirements Engineering & Corresponding User Stories
 
 ### User Requirements
 User has the ability to...
@@ -71,4 +76,3 @@ User has the ability to...
 [US-15: Unit Testing](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-15):-Unit-Testing) <br>
 [US-16: Overall Website CSS](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-16):-Overall-Website-CSS) <br>
 
-## UML Diagram
