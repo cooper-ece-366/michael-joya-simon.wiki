@@ -59,13 +59,13 @@ User has the ability to ...
 
 ### User Story Specifics
 [US-3](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-3):-Setup-Authentication-Login) <br>
-[US-11](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-11):-Connect-Edit-Profile-to-Database) <br>
-[US-11](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-11):-Connect-Edit-Profile-to-Database) <br>
-[US-11](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-11):-Connect-Edit-Profile-to-Database) <br>
-[US-11](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-11):-Connect-Edit-Profile-to-Database) <br>
-[US-11](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-11):-Connect-Edit-Profile-to-Database) <br>
-[US-11](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-11):-Connect-Edit-Profile-to-Database) <br>
-
+[US-4](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-4):-Create-Edit-Profile) <br>
+[US-5](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-5):-Filtering-Tool) <br>
+[US-6](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-6):-Initial-React-App-Setup) <br>
+[US-7](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-7):-Wireframe-Frontend) <br>
+[US-8](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-8):-See-Study-Buddies) <br>
+[US-9](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-9):-View-User-From-Filter) <br>
+[US-10](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-10):-Calendar-Scheduler) <br>
 [US-11](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-11):-Connect-Edit-Profile-to-Database) <br>
 [US-12](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-12):-Study-Buddies-Connection) <br>
 [US-13](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-13):-Get-Filter-Tool-to-Properly-Query-Other-Lava-Users) <br>
