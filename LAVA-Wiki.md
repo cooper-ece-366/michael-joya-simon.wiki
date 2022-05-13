@@ -38,7 +38,7 @@ User has the ability to ...
 * (FR-10) Requirement: From UR-3/4, easily navigate home page, with profile, feed, friends <br>
 * (FR-11) Requirement: From UR-8, pages and the transitions between them should look professional <br>
 
-### User Stories
+### Summarized User Stories
 * (US-1): From FR-0, purchase the domain name <br> 
 * (US-2): From FR-0, configure domain name into the cloud provider of choice <br>
 * (US-3): From FR-1, use the Google/Facebook/Github Authenticator API and set up front end routing capabilities for the login process <br>
@@ -56,6 +56,8 @@ User has the ability to ...
 * (US-15): From FR-3/4, complete unit testing for backend java functions <br>
 * (US-16): From FR-11, finalize website css and formatting for final presentation and demo <br>
 
+
+### Specific Wiki's for each User Story
 [US-11](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-11):-Connect-Edit-Profile-to-Database) <br>
 [US-12](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-12):-Study-Buddies-Connection) <br>
 [US-13](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-13):-Get-Filter-Tool-to-Properly-Query-Other-Lava-Users) <br>
