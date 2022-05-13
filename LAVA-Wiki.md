@@ -1,4 +1,4 @@
-Welcome to the Lava wiki!
+Welcome to the Lava Wiki!
 ![lavawiki1](https://user-images.githubusercontent.com/95701797/155925856-36309f9c-fd3c-4b83-b6da-cd65606a7d3d.png)
 
 ![lavawiki3](https://user-images.githubusercontent.com/95701797/155925764-a82437ea-1797-4850-9c8e-6edad20c0ab3.png)
@@ -61,5 +61,8 @@ User has the ability to ...
 [US-11](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-11):-Connect-Edit-Profile-to-Database) <br>
 [US-12](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-12):-Study-Buddies-Connection) <br>
 [US-13](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-13):-Get-Filter-Tool-to-Properly-Query-Other-Lava-Users) <br>
+
+
+### Sprint Planning
 
 
