@@ -1,14 +1,9 @@
-Welcome to the Lava Wiki!
-![lavawiki1](https://user-images.githubusercontent.com/95701797/155925856-36309f9c-fd3c-4b83-b6da-cd65606a7d3d.png)
-
-![lavawiki3](https://user-images.githubusercontent.com/95701797/155925764-a82437ea-1797-4850-9c8e-6edad20c0ab3.png)
-
+# Welcome to the Lava Wiki!
 
 ## Business Outcomes
 LAVA strives to assist people in finding their perfect learning community. Users are encouraged to find their “study-buddy” through LAVA to pick up a new skill, refine an existing one, and most importantly, help others learn as well.
 
-
-### Sprint Planning
+## Sprint Planning
 LINKKKKK
 
 ### User Requirements
@@ -76,3 +71,4 @@ User has the ability to...
 [US-15: Unit Testing](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-15):-Unit-Testing) <br>
 [US-16: Overall Website CSS](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-16):-Overall-Website-CSS) <br>
 
+## UML Diagram
