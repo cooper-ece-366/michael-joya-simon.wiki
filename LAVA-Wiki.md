@@ -57,7 +57,7 @@ User has the ability to ...
 * (US-16): From FR-11, finalize website css and formatting for final presentation and demo <br>
 
 
-### User Story Specifics
+### Completed User Story Specifics
 [US-3: Setup Authentication Login](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-3):-Setup-Authentication-Login) <br>
 [US-4: Create Edit Profile](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-4):-Create-Edit-Profile) <br>
 [US-5: Filtering Tool](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-5):-Filtering-Tool) <br>
