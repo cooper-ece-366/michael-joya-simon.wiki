@@ -1,14 +1,14 @@
-Welcome to the michael-joya-simon wiki!
+Welcome to the Lava wiki!
 ![lavawiki1](https://user-images.githubusercontent.com/95701797/155925856-36309f9c-fd3c-4b83-b6da-cd65606a7d3d.png)
 
 ![lavawiki3](https://user-images.githubusercontent.com/95701797/155925764-a82437ea-1797-4850-9c8e-6edad20c0ab3.png)
 
 
-# Business Outcomes
+## Business Outcomes
 LAVA strives to assist people in finding their perfect learning community. Users are encouraged to find their “study-buddy” through LAVA to pick up a new skill, refine an existing one, and most importantly, help others learn as well.
 
 
-## User Requirements
+### User Requirements
 User has the ability to ...
 * (UR-1) sign up/sign in to LAVA account
 * (UR-2) create and edit profile
@@ -19,11 +19,11 @@ User has the ability to ...
 * (UR-7) post pictures and updates to their profile
 * (UR-8) look professional
 
-## System Requirements
+### System Requirements
 * (SR-1) App will be used in mobile or web browser
 * (SR-2) Database stores user information
 
-# Functional Requirements
+### Functional Requirements
 * (FR-0) Requirement: access the LAVA app on domain name (*not known yet*) on the web <br>
 * (FR-1) Requirement: From UR-1, utilize the Google sign-in API <br> 
    * (FR-1-A) Assumption(s): The user has a Google account <br> 
@@ -38,9 +38,7 @@ User has the ability to ...
 * (FR-10) Requirement: From UR-3/4, easily navigate home page, with profile, feed, friends <br>
 * (FR-11) Requirement: From UR-8, pages and the transitions between them should look professional <br>
 
-# Non-Functional Requirements 
-
-# User Stories
+### User Stories
 * (US-1): From FR-0, purchase the domain name <br> 
 * (US-2): From FR-0, configure domain name into the cloud provider of choice <br>
 * (US-3): From FR-1, use the Google/Facebook/Github Authenticator API and set up front end routing capabilities for the login process <br>
@@ -57,7 +55,6 @@ User has the ability to ...
 * (US-14): From FR-10, make profile/bio component visible on homepage and friends page with routing to profile and edit feature. <br>
 * (US-15): From FR-3/4, complete unit testing for backend java functions <br>
 * (US-16): From FR-11, finalize website css and formatting for final presentation and demo <br>
-
 
 [US-11](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-11):-Connect-Edit-Profile-to-Database) <br>
 [US-12](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-12):-Study-Buddies-Connection) <br>
