@@ -18,6 +18,21 @@ LAVA strives to assist people in finding their perfect learning community. Users
 ## Sprint Planning
 LINKKKKK
 
+[US-3: Setup Authentication Login](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-3):-Setup-Authentication-Login) <br>
+[US-4: Create Edit Profile](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-4):-Create-Edit-Profile) <br>
+[US-5: Filtering Tool](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-5):-Filtering-Tool) <br>
+[US-6: Initial React App Setup](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-6):-Initial-React-App-Setup) <br>
+[US-7: Wireframe Frontend](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-7):-Wireframe-Frontend) <br>
+[US-8: See Study Buddies](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-8):-See-Study-Buddies) <br>
+[US-9: View User from Filter](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-9):-View-User-From-Filter) <br>
+[US-10: Calendar Scheduler](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-10):-Calendar---Scheduler) <br>
+[US-11: Connect Edit Profile to Database](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-11):-Connect-Edit-Profile-to-Database) <br>
+[US-12: Study Buddies Backend Connection](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-12):-Study-Buddies-Connection) <br>
+[US-13: Get Filter Tool to Properly filter Lava Users](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-13):-Get-Filter-Tool-to-Properly-Query-Other-Lava-Users) <br>
+[US-14: Make Snap Profile Component](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-14):-Make-Snap-Profile-Component) <br>
+[US-15: Unit Testing](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-15):-Unit-Testing) <br>
+[US-16: Overall Website CSS](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-16):-Overall-Website-CSS) <br>
+
 ## Requirements Engineering & Corresponding User Stories
 
 ### User Requirements
@@ -69,19 +84,4 @@ User has the ability to...
 * (US-16): From FR-11, finalize website css and formatting for final presentation and demo <br>
 
 
-### Completed User Story Specifics
-[US-3: Setup Authentication Login](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-3):-Setup-Authentication-Login) <br>
-[US-4: Create Edit Profile](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-4):-Create-Edit-Profile) <br>
-[US-5: Filtering Tool](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-5):-Filtering-Tool) <br>
-[US-6: Initial React App Setup](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-6):-Initial-React-App-Setup) <br>
-[US-7: Wireframe Frontend](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-7):-Wireframe-Frontend) <br>
-[US-8: See Study Buddies](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-8):-See-Study-Buddies) <br>
-[US-9: View User from Filter](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-9):-View-User-From-Filter) <br>
-[US-10: Calendar Scheduler](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-10):-Calendar---Scheduler) <br>
-[US-11: Connect Edit Profile to Database](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-11):-Connect-Edit-Profile-to-Database) <br>
-[US-12: Study Buddies Backend Connection](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-12):-Study-Buddies-Connection) <br>
-[US-13: Get Filter Tool to Properly filter Lava Users](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-13):-Get-Filter-Tool-to-Properly-Query-Other-Lava-Users) <br>
-[US-14: Make Snap Profile Component](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-14):-Make-Snap-Profile-Component) <br>
-[US-15: Unit Testing](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-15):-Unit-Testing) <br>
-[US-16: Overall Website CSS](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-16):-Overall-Website-CSS) <br>
 
