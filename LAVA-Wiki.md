@@ -16,9 +16,9 @@
 LAVA strives to assist people in finding their perfect learning community. Users are encouraged to find their “study-buddy” through LAVA to pick up a new skill, refine an existing one, and most importantly, help others learn as well.
 
 ## Sprint Planning
-Sprints and Sprint Reviews can be found here
+#### Sprints and Sprint Reviews can be found here
 
-### Detailed Completed User Stories
+#### Links to Detailed User Stories
 [US-3: Setup Authentication Login](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-3):-Setup-Authentication-Login) <br>
 [US-4: Create Edit Profile](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-4):-Create-Edit-Profile) <br>
 [US-5: Filtering Tool](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-5):-Filtering-Tool) <br>
