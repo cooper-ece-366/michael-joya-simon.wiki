@@ -13,7 +13,7 @@
 ![Sequence Diagram](https://user-images.githubusercontent.com/66694978/168402213-dbc1ae23-531f-42b2-a69e-7ed245b7d4c5.PNG)
 
 ## Business Outcomes
-LAVA strives to assist people in finding their perfect learning community. Users are encouraged to find their “study-buddy” through LAVA to pick up a new skill, refine an existing one, and most importantly, help others learn as well.
+Lava strives to assist people in finding their perfect learning community. Users are encouraged to find their “Study-Buddy” through Lava to pick up a new skill, refine an existing one, and most importantly, help others learn as well.
 
 ## Sprint Planning
 Sprints and Sprint Reviews can be found HERE <br>
