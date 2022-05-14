@@ -4,6 +4,10 @@
 
 ![UML Diagram](https://user-images.githubusercontent.com/66694978/168400210-26f92091-3514-48db-a8ef-955655bd1730.PNG)
 
+## Class Hierarchy Diagram
+
+![Class Hierarchy](https://user-images.githubusercontent.com/66694978/168404495-a3d8780c-a08c-47de-8435-faca1b735dd3.PNG)
+
 ## Sequence Diagram
 
 ![Sequence Diagram](https://user-images.githubusercontent.com/66694978/168402213-dbc1ae23-531f-42b2-a69e-7ed245b7d4c5.PNG)
