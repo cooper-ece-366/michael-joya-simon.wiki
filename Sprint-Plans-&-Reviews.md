@@ -24,7 +24,7 @@ Overall we accomplished what we needed to, but we do have to move faster with ge
 -Simon Yoon: Overall Website CSS (US-16)<br>
 -Joya Debi: Make Snap Profile Card (US-14)<br>
 
-###Sprint Review
+### Sprint Review
 Best sprint thus far.  We each completed everything we sought out to.  With Simon working on the css, the website is finally looking more professional.  Michael got the backend functioning with two new databases and Joya completed another vital frontend component.
 
 
@@ -34,5 +34,5 @@ Best sprint thus far.  We each completed everything we sought out to.  With Simo
 -Simon Yoon: Overall Website CSS (US-16)<br>
 -Joya Debi: Calendar Scheduler (US-10)<br>
 
-###Sprint Review
+### Sprint Review
 Website finalized and demo'd to the class midway through the sprint.  After that unit tests were carried out and any loose ends on the website were tied up.  We all are proud with how the website turned out!
