@@ -16,7 +16,7 @@
 Lava strives to assist people in finding their perfect learning community. Users are encouraged to find their “Study-Buddy” through Lava to pick up a new skill, refine an existing one, and most importantly, help others learn as well.
 
 ## Sprint Planning
-Sprints and Sprint Reviews can be found [here](https://github.com/cooper-ece-366/michael-joya-simon/wiki/Sprint-Plans-&-Reviews) <br> <br>
+Sprints and Sprint Reviews can be found [here](https://github.com/cooper-ece-366/michael-joya-simon/wiki/Sprint-Plans-&-Reviews) <br>
 
 Links to Detailed User Stories... <br>
 [US-3: Setup Authentication Login](https://github.com/cooper-ece-366/michael-joya-simon/wiki/(US-3):-Setup-Authentication-Login) <br>
