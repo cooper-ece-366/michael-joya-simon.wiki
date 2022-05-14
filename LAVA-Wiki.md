@@ -44,7 +44,6 @@ User has the ability to...
 * (UR-5) engage in chatrooms
 * (UR-6) schedule events 
 * (UR-7) post pictures and updates to their profile
-* (UR-8) look professional
 
 ### System Requirements
 * (SR-1) App will be used in mobile or web browser
@@ -63,7 +62,7 @@ User has the ability to...
 * (FR-8) Requirement: From UR-6, system queues events in scheduler <br> 
 * (FR-9) Requirement: From UR-7, view feed of relevant profiles <br> 
 * (FR-10) Requirement: From UR-3/4, easily navigate home page, with profile, feed, friends <br>
-* (FR-11) Requirement: From UR-8, pages and the transitions between them should look professional <br>
+* (FR-11) Requirement: From UR-1, pages and the transitions between them should look professional <br>
 
 ### Summarized User Stories
 * (US-1): From FR-0, purchase the domain name <br> 
